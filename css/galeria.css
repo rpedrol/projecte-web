@@ -23,7 +23,7 @@ div.gallery-item:hover {
 
 div.gallery-item img {
   width: 100%;
-  height: 190px;
+  height: 250px;
   display: block;
   object-fit: cover;
 }
@@ -43,9 +43,5 @@ div.gallery-item .desc {
 @media (max-width: 480px) {
   div.gallery-item {
     width: calc(100% - 10px);
-  }
-
-  div.gallery-item img {
-    height: auto;
   }
 }
