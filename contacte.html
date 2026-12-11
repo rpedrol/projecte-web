@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<title>Contacte</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <h2>Roger Pedrol</h2>
+</header>
+
+<section>
+  <nav aria-label="Navegació principal">
+    <ul>
+      <li><a href="index.html">Inici</a></li>
+      <li><a href="sobre-mi.html">Sobre mi</a></li>
+      <li><a href="projectes.html">Projectes</a></li>
+      <li><a href="galeria.html">Galeria</a></li>
+      <li><a href="contacte.html" class="active" aria-current="page">Contacte</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <article class="contacte-page">
+      <h1>Contacte</h1>
+      <form action="gracies.html" method="get">
+        <fieldset>
+          <legend>Envia'm un missatge</legend>
+          <label class="obligatori" for="nom">Nom i cognoms:</label>
+          <input type="text" id="nom" name="nom" maxlength="60" minlength="2" placeholder="El teu nom i cognoms" required>
+
+          <label class="obligatori" for="email">Adreça electrònica:</label>
+          <input type="email" id="email" name="email" maxlength="60" placeholder="nom@exemple.com" required>
+
+          <label class="obligatori" for="assumpte">Assumpte:</label>
+          <input type="text" id="assumpte" name="assumpte" maxlength="100" minlength="3" placeholder="Motiu del missatge" required>
+
+          <label class="obligatori" for="missatge">Missatge:</label>
+          <textarea id="missatge" name="missatge" maxlength="1000" minlength="10" rows="6" placeholder="Escriu el teu missatge (mínim 10 caràcters)" required></textarea>
+        </fieldset>
+
+        <button type="submit" id="enviar" name="enviar">Enviar</button>
+        <button type="reset" id="esborrar" name="esborrar">Esborrar Formulari</button>
+      </form>
+    </article>
+  </main>
+</section>
+
+<footer>
+  <p>Roger Pedrol · Portafolis personal</p>
+</footer>
+
+</body>
+</html>
