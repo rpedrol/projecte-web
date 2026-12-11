@@ -16,17 +16,8 @@ body {
   flex-direction: column;
 }
 
-header {
-  background-size: cover;
-  background-position: center;
-  background-color: #a9c4ff;
-  padding: 40px;
-  text-align: center;
-  font-size: 35px;
-  color: white;
-}
-
-section {
+section,
+.page-layout {
   display: flex;
   flex: 1;
   flex-direction: column;
